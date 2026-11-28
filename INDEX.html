@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020a18">
+
+  <title>Aibel Devasia Xaviour | International Business</title>
+  <meta name="description" content="Aibel Devasia Xaviour — MSc International Business student at National College of Ireland. Explore business strategy, analytics, accounting and professional projects.">
+
+  <meta property="og:title" content="Aibel Devasia Xaviour | International Business">
+  <meta property="og:description" content="Combining business knowledge, analytical thinking and practical project experience to solve real business challenges.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aibel Devasia Xaviour | International Business">
+  <meta name="twitter:description" content="Business, strategy, analytics and practical project experience.">
+
+  <!-- Add og:image later: 1200x630 PNG matching dark theme -->
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('aibel-theme') === 'light') {
+          document.documentElement.classList.add('light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg: #020a18;
+      --bg-grad: linear-gradient(170deg, #020a18 0%, #041028 40%, #06142e 70%, #020a18 100%);
+      --surface: rgba(8,24,56,0.85);
+      --border: rgba(0,170,255,0.12);
+      --border-glow: rgba(0,170,255,0.3);
+      --text: #d0e0f0;
+      --text-bright: #e8f0ff;
+      --text-dim: #6888aa;
+      --neon: #00aaff;
+      --cyan: #00e5ff;
+      --green: #00ff88;
+      --amber: #ffaa00;
+      --red: #ff4466;
+      --purple: #aa66ff;
+      --header-bg: rgba(2,10,24,0.78);
+      --grid: rgba(0,170,255,0.035);
+      --shadow: rgba(0,0,0,0.2);
+    }
+
+    html.light {
+      --bg: #edf4fc;
+      --bg-grad: linear-gradient(170deg, #f5f9ff 0%, #eaf2fc 40%, #e3effb 70%, #f5f9ff 100%);
+      --surface: rgba(255,255,255,0.88);
+      --border: rgba(16,92,160,0.15);
+      --border-glow: rgba(0,125,210,0.28);
+      --text: #263e58;
+      --text-bright: #102b49;
+      --text-dim: #607b98;
+      --neon: #0079c8;
+      --cyan: #008fa8;
+      --green: #008c59;
+      --amber: #a96600;
+      --red: #d43854;
+      --purple: #7846bc;
+      --header-bg: rgba(245,249,255,0.86);
+      --grid: rgba(0,100,180,0.045);
+      --shadow: rgba(20,50,90,0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -4;
+      background: var(--bg-grad);
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .orb {
+      position: fixed;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: 0.08;
+      pointer-events: none;
+      z-index: -2;
+      animation: orbit 24s ease-in-out infinite alternate;
+    }
+
+    .orb.one {
+      background: var(--neon);
+      top: -180px;
+      left: -250px;
+    }
+
+    .orb.two {
+      background: var(--purple);
+      bottom: 5%;
+      right: -260px;
+      animation-delay: -8s;
+    }
+
+    .orb.three {
+      background: var(--cyan);
+      top: 45%;
+      left: -280px;
+      animation-delay: -15s;
+    }
+
+    @keyframes orbit {
+      from { transform: translate(0,0) scale(1); }
+      to { transform: translate(100px,80px) scale(1.2); }
+    }
+
+    a {
+      color: var(--neon);
+      text-decoration: none;
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+
+    a:hover {
+      color: var(--cyan);
+      text-shadow: 0 0 12px var(--border-glow);
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 920px;
+      margin: auto;
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: var(--text-bright);
+      letter-spacing: -0.5px;
+      font-size: 15px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .icon-btn {
+      width: 39px;
+      height: 39px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 11px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: 0.2s;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--neon);
+      color: var(--cyan);
+      transform: translateY(-2px);
+    }
+
+    .icon-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      padding: 105px 0 80px;
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.08;
+      letter-spacing: -4px;
+      font-weight: 800;
+      color: var(--text-bright);
+      max-width: 850px;
+      margin-bottom: 17px;
+    }
+
+    .role {
+      font-size: clamp(17px, 3vw, 22px);
+      font-weight: 600;
+      color: var(--neon);
+      margin-bottom: 29px;
+    }
+
+    .hero-statement {
+      max-width: 740px;
+      color: var(--text);
+      font-size: clamp(19px, 3.5vw, 25px);
+      line-height: 1.55;
+      font-weight: 500;
+      letter-spacing: -0.6px;
+      margin-bottom: 34px;
+    }
+
+    .hero-statement span {
+      color: var(--cyan);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 19px;
+      color: var(--text-dim);
+      font-size: 13px;
+      margin-top: 34px;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-meta svg {
+      width: 15px;
+      height: 15px;
+      stroke: var(--neon);
+      fill: none;
+      stroke-width: 1.8;
+    }
+
+    .primary-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      background: linear-gradient(110deg, var(--neon), var(--cyan));
+      color: #001525;
+      font-size: 14px;
+      font-weight: 800;
+      border: none;
+      box-shadow: 0 5px 25px var(--border-glow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .primary-btn:hover {
+      color: #001525;
+      transform: translateY(-3px);
+      box-shadow: 0 9px 32px var(--border-glow);
+      text-shadow: none;
+    }
+
+    .primary-btn svg {
+      width: 17px;
+      height: 17px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .section-label {
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .sections {
+      padding-bottom: 75px;
+    }
+
+    .accordion {
+      margin-bottom: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 35px var(--shadow);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .accordion:hover {
+      border-color: var(--border-glow);
+    }
+
+    .accordion-header {
+      width: 100%;
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 21px;
+      background: transparent;
+      color: var(--text-bright);
+      border: none;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .number {
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
+      border: 1px solid var(--border-glow);
+      border-radius: 50%;
+      color: var(--neon);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .accordion-title {
+      flex: 1;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .toggle-symbol {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(0,170,255,0.08);
+      display: grid;
+      place-items: center;
+      color: var(--neon);
+      font-size: 20px;
+      line-height: 1;
+      font-weight: 400;
+    }
+
+    .accordion-body {
+      display: grid;
+      grid-template-rows: 1fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+
+    .accordion-body-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    .accordion-content {
+      padding: 4px 25px 28px 71px;
+      color: var(--text);
+    }
+
+    .accordion.closed .accordion-body {
+      grid-template-rows: 0fr;
+    }
+
+    .accordion-content p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .accordion-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .muted {
+      color: var(--text-dim);
+      font-size: 13px;
+    }
+
+    .highlight {
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .item {
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .item:first-child {
+      padding-top: 4px;
+    }
+
+    .item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .item h3 {
+      color: var(--text-bright);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .item .date {
+      color: var(--neon);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 9px;
+    }
+
+    .item ul {
+      padding-left: 18px;
+      margin-top: 9px;
+    }
+
+    .item li {
+      padding: 3px 0;
+      color: var(--text);
+    }
+
+    .education-card {
+      display: flex;
+      gap: 15px;
+      align-items: flex-start;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .education-card:last-child {
+      border-bottom: none;
+    }
+
+    .edu-icon {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      border-radius: 10px;
+      background: rgba(0,170,255,0.09);
+      color: var(--neon);
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+    }
+
+    .education-card h3 {
+      color: var(--text-bright);
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    .education-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .skill-group {
+      margin-bottom: 23px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-group h3 {
+      font-size: 13px;
+      color: var(--text-bright);
+      margin-bottom: 11px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      background: rgba(0,170,255,0.055);
+      border-radius: 7px;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: rgba(0,170,255,0.035);
+      min-width: 0;
+    }
+
+    .contact-icon {
+      font-size: 20px;
+      flex: 0 0 auto;
+    }
+
+    .contact-card div {
+      min-width: 0;
+    }
+
+    .contact-card small {
+      display: block;
+      color: var(--text-dim);
+      font-size: 11px;
+      margin-bottom: 2px;
+    }
+
+    .contact-card a {
+      display: block;
+      overflow-wrap: anywhere;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 35px;
+      color: var(--text-dim);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .footer strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .footer .footer-tag {
+      margin-top: 5px;
+      color: var(--text-dim);
+      font-size: 11px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 75px 0 62px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2.5px;
+      }
+
+      .accordion-header {
+        padding: 15px;
+        gap: 12px;
+      }
+
+      .accordion-content {
+        padding: 2px 17px 23px 61px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand {
+        font-size: 13px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="orb one"></div>
+  <div class="orb two"></div>
+  <div class="orb three"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand">AIBEL XAVIOUR<span style="color:var(--neon)">.</span></a>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" title="Switch theme" aria-label="Switch theme">
+          <svg id="themeIcon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="allToggle" title="Collapse all sections" aria-label="Collapse or expand all sections">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+            <path d="m15 9 3 3-3 3"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        INTERNATIONAL BUSINESS · DUBLIN, IRELAND
+      </div>
+
+      <h1>Aibel Devasia Xaviour</h1>
+
+      <div class="role">MSc International Business Student</div>
+
+      <p class="hero-statement">
+        Combining business knowledge, <span>analytical thinking</span> and practical project experience to solve real business challenges.
+      </p>
+
+      <a href="#contact" class="primary-btn">
+        Get in touch
+        <svg viewBox="0 0 24 24">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </a>
+
+      <div class="hero-meta">
+        <span>
+          <svg viewBox="0 0 24 24">
+            <path d="M12 21s8-7 8-13a8 8 0 1 0-16 0c0 6 8 13 8 13Z"></path>
+            <circle cx="12" cy="8" r="2.5"></circle>
+          </svg>
+          Dublin, Ireland
+        </span>
+
+        <span>
+          <svg viewBox="0 0 24 24">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"></path>
+          </svg>
+          National College of Ireland
+        </span>
+      </div>
+    </section>
+
+    <section class="sections">
+      <div class="section-label">Explore my profile</div>
+
+      <!-- SECTION 1 -->
+      <article class="accordion">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="number">01</span>
+          <span class="accordion-title">About Me & Education</span>
+          <span class="toggle-symbol">−</span>
+        </button>
+
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <div class="accordion-content">
+
+              <p>
+                I am an MSc International Business student at the
+                <span class="highlight">National College of Ireland</span>,
+                with a First Class Bachelor of Business Administration from
+                Kristu Jayanti College, Bengaluru, India.
+              </p>
+
+              <p>
+                My academic background and project experience have helped me develop an interest in business analytics, market research, financial management and strategic planning.
+              </p>
+
+              <div class="education-card">
+                <div class="edu-icon">🎓</div>
+                <div>
+                  <h3>MSc International Business</h3>
+                  <p>National College of Ireland · Dublin, Ireland</p>
+                  <p>January 2026 – Present</p>
+                </div>
+              </div>
+
+              <div class="education-card">
+                <div class="edu-icon">📚</div>
+                <div>
+                  <h3>Bachelor of Business Administration (BBA)</h3>
+                  <p>Kristu Jayanti College · Bengaluru, India</p>
+                  <p>2022 – 2025 · First Class · CGPA: 7.51</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 2 -->
+      <article class="accordion">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="number">02</span>
+          <span class="accordion-title">Professional Experience</span>
+          <span class="toggle-symbol">−</span>
+        </button>
+
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <div class="accordion-content">
+
+              <div class="item">
+                <h3>Accounting Intern</h3>
+                <div class="date">MAY – JUNE 2024 · THE HOTEL ELEGANCE · KANNUR, INDIA</div>
+
+                <ul>
+                  <li>Assisted with day-to-day bookkeeping and maintained accurate ledger entries for over 100 daily hotel transactions.</li>
+                  <li>Processed and verified 200+ invoices monthly, supporting routine financial record-keeping.</li>
+                  <li>Used Excel to automate approximately 60% of the monthly payroll process for 40+ staff members, cutting manual calculation time significantly each cycle.</li>
+                  <li>Assisted in preparing monthly financial summaries for management review, helping identify discrepancies and improve reporting accuracy.</li>
+                </ul>
+              </div>
+
+              <p class="muted">
+                Experience focused on accounting operations, Excel, financial records and reporting accuracy.
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 3 -->
+      <article class="accordion">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="number">03</span>
+          <span class="accordion-title">Projects & Business Strategy</span>
+          <span class="toggle-symbol">−</span>
+        </button>
+
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <div class="accordion-content">
+
+              <div class="item">
+                <h3>HOST IT — C2C Gadget Rental Platform</h3>
+                <div class="date">MSc INTERNATIONAL BUSINESS · NATIONAL COLLEGE OF IRELAND</div>
+
+                <p>
+                  Originated the business idea for HOST IT, a C2C gadget rental platform designed for Dublin's student community.
+                </p>
+
+                <ul>
+                  <li>Targeted a market of 15,000+ students across local universities.</li>
+                  <li>Co-developed the full business plan with a four-member team, covering opportunity, customer and competitor analysis.</li>
+                  <li>Applied SWOT, PESTEL, 7Ps and AIDA frameworks to evaluate the business opportunity and develop its market strategy.</li>
+                  <li>Designed a revenue model combining a 30% commission per rental, a flat €10 delivery fee and a 30% security deposit.</li>
+                  <li>Presented and defended the business plan in a live group presentation.</li>
+                </ul>
+              </div>
+
+              <div class="item">
+                <h3>Consumer Behaviour & Brand Preference Survey</h3>
+                <div class="date">BBA · SOFT DRINKS INDUSTRY</div>
+
+                <ul>
+                  <li>Conducted primary data collection and analysis as part of a team study surveying 120+ consumers on Coca-Cola and Pepsi brand preferences in Bangalore.</li>
+                  <li>Analysed survey responses to identify key purchase drivers.</li>
+                  <li>Found that price sensitivity influenced brand-switching decisions for 65% of respondents, informing pricing-strategy recommendations.</li>
+                </ul>
+              </div>
+
+              <div class="item">
+                <h3>Market Entry Strategy — Veda</h3>
+                <div class="date">BBA · AYURVEDIC PERSONAL CARE BRAND</div>
+
+                <ul>
+                  <li>Collaborated on a go-to-market strategy for a premium-yet-affordable Ayurvedic cosmetics brand.</li>
+                  <li>Contributed to target market identification, market segmentation and competitive positioning.</li>
+                  <li>Identified a targeted segment projected to lower customer acquisition costs by up to 20% versus a mass-market approach.</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 4 -->
+      <article class="accordion">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="number">04</span>
+          <span class="accordion-title">Skills & Certifications</span>
+          <span class="toggle-symbol">−</span>
+        </button>
+
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <div class="accordion-content">
+
+              <div class="skill-group">
+                <h3>Technical & Analytical</h3>
+                <div class="chips">
+                  <span class="chip">Advanced Excel with AI</span>
+                  <span class="chip">Power BI</span>
+                  <span class="chip">Business Analysis</span>
+                  <span class="chip">Market Research</span>
+                  <span class="chip">Data Analysis</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3>Business & Strategy</h3>
+                <div class="chips">
+                  <span class="chip">Strategic Planning</span>
+                  <span class="chip">Market Segmentation</span>
+                  <span class="chip">Competitive Analysis</span>
+                  <span class="chip">Business Model Development</span>
+                  <span class="chip">Financial & Revenue Planning</span>
+                  <span class="chip">SWOT Analysis</span>
+                  <span class="chip">PESTEL Analysis</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3>Professional</h3>
+                <div class="chips">
+                  <span class="chip">Presentation & Communication</span>
+                  <span class="chip">Teamwork & Collaboration</span>
+                  <span class="chip">Problem Solving</span>
+                </div>
+              </div>
+
+              <div class="item">
+                <h3>Certifications</h3>
+                <ul>
+                  <li>Google AI Essentials</li>
+                  <li>NPTEL Certification — Design Thinking: A Primer, IIT Madras</li>
+                  <li>NPTEL Certification — Marketing Management - I</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION 5 -->
+      <article class="accordion" id="contact">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="number">05</span>
+          <span class="accordion-title">Contact & Professional Links</span>
+          <span class="toggle-symbol">−</span>
+        </button>
+
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <div class="accordion-content">
+
+              <p>
+                Interested in connecting about professional opportunities, business projects or collaboration? Feel free to reach out.
+              </p>
+
+              <div class="contact-grid">
+
+                <div class="contact-card">
+                  <span class="contact-icon">✉️</span>
+                  <div>
+                    <small>Email</small>
+                    <a href="mailto:aibelxaviour@gmail.com">aibelxaviour@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-card">
+                  <span class="contact-icon">📱</span>
+                  <div>
+                    <small>Phone</small>
+                    <a href="tel:+353894609226">+353 89 460 9226</a>
+                  </div>
+                </div>
+
+                <div class="contact-card">
+                  <span class="contact-icon">💼</span>
+                  <div>
+                    <small>LinkedIn</small>
+                    <a href="https://www.linkedin.com/in/aibel-devasia-xaviour" target="_blank" rel="noopener noreferrer">View LinkedIn Profile ↗</a>
+                  </div>
+                </div>
+
+                <div class="contact-card">
+                  <span class="contact-icon">📍</span>
+                  <div>
+                    <small>Location</small>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Dublin%2C+Ireland" target="_blank" rel="noopener noreferrer">Dublin, Ireland</a>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>Aibel Devasia Xaviour</strong> · © <span id="year"></span>
+      <div class="footer-tag">Built with the AI Badge</div>
+    </div>
+  </footer>
+
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Theme toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    function updateThemeIcon() {
+      const isLight = document.documentElement.classList.contains('light');
+
+      themeIcon.innerHTML = isLight
+        ? '<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"></path>'
+        : '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>';
+
+      themeToggle.title = isLight ? 'Switch to dark mode' : 'Switch to light mode';
+      themeToggle.setAttribute('aria-label', themeToggle.title);
+    }
+
+    updateThemeIcon();
+
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('light');
+
+      const isLight = document.documentElement.classList.contains('light');
+
+      try {
+        localStorage.setItem('aibel-theme', isLight ? 'light' : 'dark');
+      } catch (e) {}
+
+      updateThemeIcon();
+    });
+
+    // Accordion functionality
+    const accordions = Array.from(document.querySelectorAll('.accordion'));
+
+    function setAccordion(accordion, open) {
+      const header = accordion.querySelector('.accordion-header');
+      const symbol = accordion.querySelector('.toggle-symbol');
+
+      accordion.classList.toggle('closed', !open);
+      header.setAttribute('aria-expanded', String(open));
+      symbol.textContent = open ? '−' : '+';
+    }
+
+    accordions.forEach(accordion => {
+      const header = accordion.querySelector('.accordion-header');
+
+      header.addEventListener('click', () => {
+        setAccordion(accordion, accordion.classList.contains('closed'));
+        updateAllToggle();
+      });
+    });
+
+    const allToggle = document.getElementById('allToggle');
+
+    function updateAllToggle() {
+      const allClosed = accordions.every(item => item.classList.contains('closed'));
+
+      allToggle.title = allClosed ? 'Expand all sections' : 'Collapse all sections';
+
+      allToggle.innerHTML = allClosed
+        ? '<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path><path d="m9 9-3 3 3 3"></path></svg>'
+        : '<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path><path d="m15 9 3 3-3 3"></path></svg>';
+
+      allToggle.setAttribute('aria-label', allToggle.title);
+    }
+
+    allToggle.addEventListener('click', () => {
+      const allClosed = accordions.every(item => item.classList.contains('closed'));
+
+      accordions.forEach(accordion => {
+        setAccordion(accordion, allClosed);
+      });
+
+      updateAllToggle();
+    });
+
+    updateAllToggle();
+  </script>
+
+</body>
+</html>
